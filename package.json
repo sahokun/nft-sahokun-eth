@@ -4,7 +4,7 @@
   },
   "dependencies": {
     "prettier": "^3.10.1",
-    "stylelint": "^18.0.0",
+    "stylelint": "^18.1.0",
     "stylelint-config-prettier": "^9.0.5",
     "stylelint-prettier": "^5.1.0"
   },
